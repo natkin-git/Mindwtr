@@ -36,6 +36,7 @@ vi.mock('expo-router', () => {
           { key: 'calendar-key', name: 'calendar-tab' },
           { key: 'contexts-key', name: 'contexts-tab' },
           { key: 'review-key', name: 'review-tab' },
+          { key: 'life-os-key', name: 'life-os' },
           { key: 'menu-key', name: 'menu' },
         ],
       },
@@ -47,6 +48,7 @@ vi.mock('expo-router', () => {
         'calendar-key': { options: { title: 'Calendar' } },
         'contexts-key': { options: { title: 'Contexts' } },
         'review-key': { options: { title: 'Review' } },
+        'life-os-key': { options: { title: 'Life OS' } },
         'menu-key': { options: { title: 'Menu', tabBarAccessibilityLabel: 'Menu' } },
       },
       navigation: {
@@ -144,6 +146,7 @@ vi.mock('../contexts/language-context', () => ({
       'tab.menu': 'Menu',
       'tab.next': 'Next',
       'tab.review': 'Review',
+      'tab.lifeOs': 'Life OS',
       'common.close': 'Close',
     }[key] ?? key),
   }),

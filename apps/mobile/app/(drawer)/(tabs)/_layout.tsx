@@ -1,7 +1,7 @@
 import { Link, Tabs, useRouter } from 'expo-router';
 import { CommonActions } from '@react-navigation/native';
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
-import { Search, Inbox, ArrowRightCircle, Calendar, Circle, ClipboardCheck, Folder, Menu, Mic, Plus } from 'lucide-react-native';
+import { Search, Inbox, ArrowRightCircle, Calendar, Circle, ClipboardCheck, Folder, Menu, Mic, Orbit, Plus } from 'lucide-react-native';
 import { Animated, Dimensions, PanResponder, Platform, Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View, type ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -375,7 +375,7 @@ function NativeTabBar({
   quickAccessTabRoute: string;
 }) {
   const longPressRef = useRef(false);
-  const visibleTabNames = new Set(['inbox', 'focus', 'capture', quickAccessTabRoute, 'menu']);
+  const visibleTabNames = new Set(['inbox', 'focus', 'capture', quickAccessTabRoute, 'life-os', 'menu']);
   const visibleRoutes = state.routes.filter((route) => visibleTabNames.has(route.name));
 
   return (
@@ -767,6 +767,15 @@ export default function TabLayout() {
           href: quickAccessView === 'review' ? undefined : null,
           tabBarIcon: ({ color, focused }) => (
             <ClipboardCheck size={focused ? 26 : 24} color={color} strokeWidth={2} opacity={focused ? 1 : 0.8} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="life-os"
+        options={{
+          title: t('tab.lifeOs'),
+          tabBarIcon: ({ color, focused }) => (
+            <Orbit size={focused ? 26 : 24} color={color} strokeWidth={2} opacity={focused ? 1 : 0.8} />
           ),
         }}
       />

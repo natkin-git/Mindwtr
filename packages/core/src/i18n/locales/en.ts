@@ -98,6 +98,17 @@ export const en: Record<string, string> = {
         'tab.agenda': 'Agenda',
         'tab.calendar': 'Calendar',
         'tab.review': 'Review',
+        'tab.lifeOs': 'Life OS',
+
+        // Life OS (Mobile)
+        'lifeOs.lifeAreas.title': 'Life Areas',
+        'lifeOs.lifeAreas.description': 'High-level domains that organize your commitments and projects.',
+        'lifeOs.researchProgrammes.title': 'Research Programmes',
+        'lifeOs.researchProgrammes.description': 'Ongoing research threads and knowledge work you are actively pursuing.',
+        'lifeOs.yearlyGoals.title': 'Yearly Goals',
+        'lifeOs.yearlyGoals.description': 'Outcomes you intend to achieve during the current year.',
+        'lifeOs.stalledProjects.title': 'Stalled Projects',
+        'lifeOs.stalledProjects.description': 'Active projects that have not moved forward recently.',
 
         // List Views
         'list.inbox': 'Inbox',
